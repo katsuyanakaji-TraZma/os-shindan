@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29T12:36+09:00",
+ "checkedAt": "2026-11-29T17:16+09:00",
  "note": {
   "listStatus": 200,
   "latest": [
@@ -40,7 +40,12 @@
    "n92beb2e3e1c1": "公開済み",
    "n94df31e23ba1": "公開済み",
    "na2a2e44623e7": "公開済み",
-   "nd072dae4d26b": "公開済み"
+   "nd072dae4d26b": "公開済み",
+   "n86aaaf879bfa": "未公開（404）",
+   "ne1ccf1d30946": "未公開（404）",
+   "n1caf50750ae7": "未公開（404）",
+   "n52d0d3cb3da1": "未公開（404）",
+   "n50ee9bc1a914": "未公開（404）"
   }
  },
  "amazon": {
@@ -50,7 +55,7 @@
    "asins": []
   },
   "GOKIGEN vol.4": {
-   "httpStatus": 200,
+   "httpStatus": 503,
    "found": false,
    "asins": []
   }
