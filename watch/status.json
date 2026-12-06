@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06T05:40+09:00",
+ "checkedAt": "2026-12-06T11:02+09:00",
  "note": {
   "listStatus": 200,
   "latest": [
@@ -51,7 +51,7 @@
  },
  "amazon": {
   "立てた目標は、なぜすぐ忘れ去られるのか": {
-   "httpStatus": 200,
+   "httpStatus": 503,
    "found": false,
    "asins": []
   },
